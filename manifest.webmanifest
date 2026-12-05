@@ -1,0 +1,11 @@
+{
+  "name": "روز من | دستیار زندگی بهتر",
+  "short_name": "روز من",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "description": "برنامه‌ریزی روزانه، مدیریت مالی و توسعه فردی"
+}
